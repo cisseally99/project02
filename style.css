@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  padding: 20px 80px;
+  margin-top: 10px;
+  background-color: #ae6ab0;
+  color: #fff;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.banner {
+  color: #000;
+}
+.hero {
+  display: flex;
+  padding: 0 80px;
+  background-color: skyblue;
+}
+.hero h1 {
+  font-size: 70px;
+}
+.articles {
+  margin-left: 250px;
+}
+.articles li {
+  list-style: none;
+}
+.articles h2 {
+  font-size: 40px;
+}
+.resume {
+  align-items: center;
+  padding: 20px 90px;
+}
+.resume h2 {
+  font-size: 50px;
+  padding-right: 50px;
+}
+.table {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  border: 2px;
+}
+.table td {
+  padding-left: 70px;
+}
+.syntax{
+  padding-left: 50px;
+}
+audio {
+  margin-bottom: 30px;
+}
+
+.btn {
+  border: none;
+}
+.contact{
+    display: block;
+  background-color: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px;
+  box-shadow: rgb(0,  0, 0, 0.8) ;
+  margin-left: 50px;
+  width: 300px;
+  height: 250px;
+}
+.contact input{
+   width: 250px;
+  border-radius: 5px;
+  border: 1px solid #000;
+  margin-bottom: 20px;
+  padding: 10px;
+  align-items: center;
+}
